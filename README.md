@@ -165,6 +165,7 @@ To add or remove items from this list, please make a pull request.
 * https://archive3d.net/
 * https://sharecg.com/
 * http://creativity103.com/
+* https://mint.gg/free-3d-models
 
 ## Sounds & Music
 
