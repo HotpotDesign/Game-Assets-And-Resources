@@ -193,6 +193,7 @@ To add or remove items from this list, please make a pull request.
 * http://opsound.org/index.php
 * https://silvermansound.com/free-music
 * http://raisedbeaches.com/octave/index.html
+* [Free Studio Packs (CC0)](https://github.com/haidood/free-studio-packs-cc0)
 
 ## Fonts
 
